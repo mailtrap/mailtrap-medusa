@@ -1,0 +1,19 @@
+.github/workflows/compatibility.yml
+  s_4b993e09f35521::t_37d8d8b4628220 28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "afedc3749b38df50694a0e37020c02ec05fac71e",
+  "prompts": {},
+  "sessions": {
+    "s_4b993e09f35521": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f69b455d-58ff-4944-bcb5-ebca7abd2701",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Maciej Walusiak <maciej.walusiak@railsware.com>"
+    }
+  }
+}
