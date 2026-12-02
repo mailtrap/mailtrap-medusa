@@ -25,7 +25,7 @@ jobs:
               @medusajs/admin-sdk@2.22.0 @medusajs/cli@2.22.0 @medusajs/eslint-plugin@2.22.0
               @medusajs/framework@2.22.0 @medusajs/icons@2.22.0 @medusajs/medusa@2.22.0
               @medusajs/test-utils@2.22.0 @medusajs/ui@4.2.1 mailtrap@5.0.0
-              react@18.3.1 react-dom@18.3.1
+              react@18.3.1 react-dom@18.3.1 eslint@9.39.5
           - deps: latest
             install: >-
               @medusajs/admin-sdk@latest @medusajs/cli@latest @medusajs/eslint-plugin@latest
