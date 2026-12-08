@@ -85,6 +85,6 @@
     "url": "https://github.com/mailtrap/mailtrap-medusa/issues"
   },
   "dependencies": {
-    "mailtrap": "^5.0.0"
+    "mailtrap": "^6.2.1"
   }
 }
