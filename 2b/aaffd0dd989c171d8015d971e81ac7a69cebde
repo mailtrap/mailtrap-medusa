@@ -1,0 +1,19 @@
+.tool-versions
+  s_5290531127d609::t_a458a0f9ceb62c 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "2baaffd0dd989c171d8015d971e81ac7a69cebde",
+  "prompts": {},
+  "sessions": {
+    "s_5290531127d609": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "54d813d4-aa41-4b65-8907-bd87a876efcc",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Maciej Walusiak <maciej.walusiak@railsware.com>"
+    }
+  }
+}
