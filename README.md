@@ -1,6 +1,6 @@
 # mailtrap-medusa
 
-Mailtrap Email API notification provider for Medusa. Requires Medusa 2.22 or a newer 2.x release.
+Mailtrap Email API notification provider for Medusa. Requires Node.js 22 or newer and Medusa 2.22 or a newer 2.x release.
 
 ## Prerequisites
 
